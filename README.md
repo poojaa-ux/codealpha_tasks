@@ -1,41 +1,30 @@
-# Basic Network Sniffer
+# Cyber Security Internship Tasks
 
-## Project Overview
-This project is a basic network sniffer developed using Python and Scapy. It captures network packets and displays information such as source IP address, destination IP address and protocol.
+This repository contains the Python-based projects completed as part of the Cyber Security Internship.
 
-## Technologies Used
-- Python
-- Scapy
-- VS Code
+## Task 1 – Basic Network Sniffer
 
-## Features
-- Captures network packets.
-- Displays source and destination IP addresses.
-- Identifies network protocols such as TCP, UDP and ICMP.
-- Displays basic packet information.
+- Developed a basic network sniffer using Python and Scapy.
+- Captured network packets and displayed source IP, destination IP and protocols.
+- Identified protocols such as TCP, UDP and ICMP.
+- Included program execution and packet capture screenshots.
 
-## Installation
-Install the required Scapy library:
+**Technologies:** Python, Scapy, VS Code
 
-```bash
-pip install scapy
-```
+## Task 3 – Secure Coding Review
 
-## Execution
-Run the Python program using:
+- Conducted a security review of a Python-based login system.
+- Identified common security vulnerabilities through manual code inspection.
+- Performed static code analysis using Bandit 1.9.4.
+- Implemented security improvements using PBKDF2 hashing, input validation and login attempt restrictions.
+- Documented findings, recommendations and remediation steps.
 
-```bash
-python network_sniffer.py
-```
+**Technologies:** Python, Bandit
 
-Run with the necessary permissions to capture network traffic.
+## Repository Contents
 
-## Screenshots
-The `screenshots` folder contains four screenshots demonstrating program execution and packet capture.
+Each task contains its respective source code, documentation and supporting screenshots.
 
 ## Conclusion
-This project helped demonstrate how network packets are captured and how basic network protocols and packet information can be observed.
 
-
-
-
+These tasks provided practical experience in network packet analysis, identifying security vulnerabilities and implementing basic cybersecurity practices.
